@@ -1,0 +1,13 @@
+<view class="container">
+  <view class="logo-section">
+    <text class="title">猜不透</text>
+    <text class="subtitle">趣味猜谜挑战</text>
+  </view>
+  
+  <view class="tips-section">
+    <text class="tips-title">游戏规则</text>
+    <text class="tips-content">根据提示猜答案\n答对得分，答错不扣分\n看看你能猜对多少题？</text>
+  </view>
+  
+  <button class="btn-primary" bindtap="startGame">开始挑战</button>
+</view>

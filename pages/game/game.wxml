@@ -1,0 +1,28 @@
+<view class="container">
+  <view class="progress-bar">
+    <view class="progress-inner" style="width: {{progress}}%"></view>
+  </view>
+  
+  <view class="score-badge">
+    <text>得分: {{score}}</text>
+  </view>
+  
+  <view class="question-card">
+    <text class="question-type">{{currentQuestion.type}}</text>
+    <text class="question-content">{{currentQuestion.content}}</text>
+  </view>
+  
+  <view class="options-list">
+    <block wx:for="{{currentQuestion.options}}" wx:key="index">
+      <view class="option-item {{selectedIndex === index ? (item.correct ? 'correct' : 'wrong') : ''}}" 
+            bindtap="selectOption" 
+            data-index="{{index}}">
+        <text class="option-text">{{item.text}}</text>
+      </view>
+    </block>
+  </view>
+  
+  <view class="action-area" wx:if="{{showNext}}">
+    <button class="btn-next" bindtap="nextQuestion">{{isLast ? '查看结果' : '下一题'}}</button>
+  </view>
+</view>

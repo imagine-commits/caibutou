@@ -1,0 +1,95 @@
+.container {
+  background: linear-gradient(180deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  padding: 60rpx 30rpx;
+  box-sizing: border-box;
+}
+
+.result-card {
+  background: #fff;
+  border-radius: 30rpx;
+  padding: 50rpx 40rpx;
+  box-shadow: 0 15rpx 50rpx rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.result-title {
+  display: block;
+  font-size: 40rpx;
+  color: #333;
+  font-weight: bold;
+  margin-bottom: 40rpx;
+}
+
+.score-section {
+  margin-bottom: 40rpx;
+}
+
+.score-label {
+  display: block;
+  font-size: 28rpx;
+  color: #999;
+  margin-bottom: 10rpx;
+}
+
+.score-value {
+  display: block;
+  font-size: 100rpx;
+  font-weight: bold;
+  color: #764ba2;
+}
+
+.stats-section {
+  display: flex;
+  justify-content: space-around;
+  padding: 30rpx 0;
+  border-top: 1rpx solid #eee;
+  border-bottom: 1rpx solid #eee;
+  margin-bottom: 40rpx;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-value {
+  display: block;
+  font-size: 40rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 8rpx;
+}
+
+.stat-label {
+  display: block;
+  font-size: 24rpx;
+  color: #999;
+}
+
+.comment-section {
+  padding: 20rpx 0;
+}
+
+.comment {
+  font-size: 30rpx;
+  color: #666;
+  line-height: 1.6;
+}
+
+.btn-retry {
+  background: #fff;
+  color: #764ba2;
+  font-weight: bold;
+  border-radius: 50rpx;
+  margin-top: 50rpx;
+  width: 80%;
+}
+
+.btn-share {
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  border: 2rpx solid #fff;
+  border-radius: 50rpx;
+  margin-top: 30rpx;
+  width: 80%;
+}

@@ -1,0 +1,29 @@
+<view class="container">
+  <view class="result-card">
+    <text class="result-title">挑战完成！</text>
+    <view class="score-section">
+      <text class="score-label">你的得分</text>
+      <text class="score-value">{{score}}</text>
+    </view>
+    <view class="stats-section">
+      <view class="stat-item">
+        <text class="stat-value">{{total}}</text>
+        <text class="stat-label">总题数</text>
+      </view>
+      <view class="stat-item">
+        <text class="stat-value">{{correct}}</text>
+        <text class="stat-label">答对</text>
+      </view>
+      <view class="stat-item">
+        <text class="stat-value">{{wrong}}</text>
+        <text class="stat-label">答错</text>
+      </view>
+    </view>
+    <view class="comment-section">
+      <text class="comment">{{comment}}</text>
+    </view>
+  </view>
+  
+  <button class="btn-retry" bindtap="replay">再来一次</button>
+  <button class="btn-share" open-type="share">分享给好友</button>
+</view>
